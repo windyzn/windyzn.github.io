@@ -475,7 +475,7 @@
   </p>
   <div class="hero-links">
     <a href="https://github.com/windyzn" class="btn btn-primary" target="_blank">↗ GitHub</a>
-    <a href="mailto:windy@molecularyou.com" class="btn btn-ghost">✉ Email</a>
+    <a href="mailto:windy.znw@gmail.com" class="btn btn-ghost">✉ Email</a>
   </div>
 </section>
 
@@ -486,12 +486,6 @@
   <section class="section" id="projects">
     <div class="section-header">
       <h2 class="section-title">Projects</h2>
-    </div>
-
-    <div class="filter-row">
-      <button class="filter-pill active" data-filter="all">All</button>
-      <button class="filter-pill" data-filter="personal">Personal Apps</button>
-      <button class="filter-pill" data-filter="work">Molecular You</button>
     </div>
 
     <div class="project-grid" id="project-grid">
@@ -596,53 +590,8 @@
         </div>
       </a>
 
-      <a class="card" href="https://windyzn.github.io/scoring-workbench/" target="_blank" data-category="work">
-        <div class="card-top">
-          <div class="card-emoji">⚖️</div>
-          <span class="cat-tag cat-work">Molecular You</span>
-        </div>
-        <div class="card-title">Scoring Workbench</div>
-        <div class="card-desc">Internal tool to tune biomarker scoring weights across a biomarker–process–systems framework and explore aggregate score distributions.</div>
-        <div class="card-footer">
-          <div class="tech-tags">
-            <span class="tech-tag">JavaScript</span>
-            <span class="tech-tag">Data</span>
-          </div>
-          <span class="link-arrow">↗</span>
-        </div>
-      </a>
 
-      <a class="card" href="https://windyzn.github.io/bio-age-explorer/" target="_blank" data-category="work">
-        <div class="card-top">
-          <div class="card-emoji">🧬</div>
-          <span class="cat-tag cat-work">Molecular You</span>
-        </div>
-        <div class="card-title">Biological Age Explorer</div>
-        <div class="card-desc">Interactive visualization tool for exploring biological age estimates derived from multi-omic biomarker panels.</div>
-        <div class="card-footer">
-          <div class="tech-tags">
-            <span class="tech-tag">JavaScript</span>
-            <span class="tech-tag">Data Viz</span>
-          </div>
-          <span class="link-arrow">↗</span>
-        </div>
-      </a>
 
-      <a class="card" href="https://windyzn.github.io/my-hormone-health/" target="_blank" data-category="work">
-        <div class="card-top">
-          <div class="card-emoji">🩺</div>
-          <span class="cat-tag cat-work">Molecular You</span>
-        </div>
-        <div class="card-title">Hormone Health</div>
-        <div class="card-desc">Client-facing hormone biomarker report. Upload test data as CSV and explore personalized insights organized by health category.</div>
-        <div class="card-footer">
-          <div class="tech-tags">
-            <span class="tech-tag">HTML</span>
-            <span class="tech-tag">Health</span>
-          </div>
-          <span class="link-arrow">↗</span>
-        </div>
-      </a>
 
     </div>
   </section>
@@ -735,27 +684,9 @@
   <span class="footer-text">so windy today · 2025</span>
   <div class="footer-links">
     <a href="https://github.com/windyzn" target="_blank">GitHub</a>
-    <a href="mailto:windy@molecularyou.com">Email</a>
+    <a href="mailto:windy.znw@gmail.com">Email</a>
   </div>
 </footer>
-
-<script>
-  const pills = document.querySelectorAll('.filter-pill');
-  const cards = document.querySelectorAll('#project-grid .card');
-
-  pills.forEach(pill => {
-    pill.addEventListener('click', () => {
-      pills.forEach(p => p.classList.remove('active'));
-      pill.classList.add('active');
-
-      const filter = pill.dataset.filter;
-      cards.forEach(card => {
-        const show = filter === 'all' || card.dataset.category === filter;
-        card.classList.toggle('hidden', !show);
-      });
-    });
-  });
-</script>
 
 </body>
 </html>
